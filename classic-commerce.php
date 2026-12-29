@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Classic Commerce
  * Plugin URI: https://github.com/ClassicPress-plugins/classic-commerce
- * Description: A simple, powerful and independent e-commerce platform. Sell anything with ease.
- * Version: 1.0.4
+ * Description: Deprecated: Classic Commerce is no longer maintained. It gets no security fixes. There is no replacement plugin. Move your store to another e-commerce solution.
+ * Version: 1.1.0
  * Author: ClassicPress Research Team
  * Author URI: https://github.com/ClassicPress-plugins/classic-commerce
  * Text Domain: classic-commerce
@@ -148,6 +148,11 @@ if ( $_cc_can_load ) {
 	// Define WC_PLUGIN_FILE.
 	if ( ! defined( 'WC_PLUGIN_FILE' ) ) {
 		define( 'WC_PLUGIN_FILE', __FILE__ );
+	}
+
+	// Show the deprecation notice in the admin.
+	if ( is_admin() ) {
+		include_once dirname( __FILE__ ) . '/includes/cc-deprecation-notice.php';
 	}
 
 	// Include the main WooCommerce class.

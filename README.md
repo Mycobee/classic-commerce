@@ -1,6 +1,8 @@
 # Classic Commerce [![Build Status](https://travis-ci.com/ClassicPress-plugins/classic-commerce.svg?branch=master)](https://travis-ci.com/ClassicPress-plugins/classic-commerce)
 
-Welcome to the Classic Commerce repository on GitHub. This is a fork of WooCommerce and is still in development.
+> **Deprecated:** Classic Commerce is deprecated and no longer maintained. It gets no security fixes. There is no replacement plugin. Move your store to another e-commerce solution.
+
+Welcome to the Classic Commerce repository on GitHub. This is a fork of WooCommerce.
 
 Classic Commerce is a simple, powerful and independent e-commerce platform. Sell anything with ease.
 
